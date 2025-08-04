@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import './portfolio.css';
+import './Portfolio.css';
 import poert1 from "../assets/imge/poert1.png";
 import poert2 from "../assets/imge/port2.png";
 import poert3 from "../assets/imge/port3.png";
